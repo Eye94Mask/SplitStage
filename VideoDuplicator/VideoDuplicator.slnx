@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="VideoDuplicator/VideoDuplicator.vcxproj" Id="8194a25f-f354-4b65-87dc-e36efdb4be2d">
+    <BuildType Solution="Debug|x64" Project="Release" />
+  </Project>
+</Solution>
