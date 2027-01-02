@@ -33,6 +33,26 @@ int main() {
 
         return 1;
     }
+    
+    if (monitors.empty()) {
+        std::wcerr << L"No monitors detected." << std::endl;
+        return 1;
+    }
+
+    DesktopDuplicator duplicator;
+
+    hr = duplicator.Initialize(monitors[0]);
+
+    if (FAILED(hr)) {
+        std::wcerr
+            << L"Failed to initialize Desktop Duplication. HRESULT: 0x"
+            << std::hex
+            << static_cast<unsigned long>(hr)
+            << std::dec
+            << std::endl;
+
+        return 1;
+    }
 
     std::wcout
         << L"SplitStage - Monitor Enumeration"
